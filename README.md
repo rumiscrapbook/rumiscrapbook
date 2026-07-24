@@ -1,16 +1,37 @@
 ## Hi there 👋
 
-<!--
-**rumiscrapbook/rumiscrapbook** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Rumi 👋</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+🌸 Student • 🍀 Learning • 🚀 Building My Portfolio
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🌱 About Me
+
+- 📚 Documenting my learning journey through reading journals
+- 🎮 Recreating Scratch games with code
+- 🎨 Designing posters and brand concepts in Canva
+- 💻 Learning coding by building projects
+- 🚀 Building a portfolio while improving my skills every day
+
+## 🛠️ Tools & Platforms
+
+- GitHub
+- Replit
+- Scratch
+- Canva
+
+## 🎯 Current Focus
+
+- 📖 Reading books and writing daily learning journals
+- 🎮 Turning Scratch projects into code
+- 🎨 Creating original Canva designs
+- 💻 Building creative projects while learning
+
+### 💭 Quote
+
+> "Small steps every day become big achievements."
+
+⭐ Thanks for visiting my profile!
